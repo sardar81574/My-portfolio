@@ -48,7 +48,7 @@ export const Navbar = ({ menuOpen, setMenuOpen }) => {
 
           {/* Logo */}
           <a href="#home" className="font-mono text-xl font-black text-white">
-            pedro<span className="text-blue-500">.tech</span>
+            Sardar<span className="text-blue-500">.tech</span>
           </a>
 
           {/* Hamburger */}
